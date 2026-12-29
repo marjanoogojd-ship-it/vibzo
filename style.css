@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0;font-family:system-ui,sans-serif}html,body{height:100%}body{background:#0d1b1e;color:#fff;display:flex;flex-direction:column;height:100dvh}
+main{flex:1;overflow:auto;min-height:0}main.feed{scroll-snap-type:y mandatory}
+section{height:100%;position:relative;scroll-snap-align:start;scroll-snap-stop:always}video{width:100%;height:100%;object-fit:contain;background:#000}
+.side{position:absolute;right:8px;bottom:20px;display:grid;gap:10px;text-align:center}.cap{position:absolute;left:12px;right:80px;bottom:16px;text-shadow:0 1px 4px #000;overflow-wrap:anywhere}
+button,.btn{border:0;border-radius:12px;padding:9px 12px;background:#ffffff1f;color:#fff;font-size:15px;cursor:pointer}.go{background:#12b886;font-weight:700}
+nav,.tabs{display:flex;justify-content:space-around;padding:8px;gap:4px}nav{padding-bottom:calc(8px + env(safe-area-inset-bottom))}.on{color:#38d9a9;font-weight:700}
+.page{padding:14px;display:grid;gap:10px;align-content:start}.row{display:flex;gap:10px;align-items:center;justify-content:space-between;background:#ffffff12;padding:10px;border-radius:12px;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.grid button{aspect-ratio:3/4;border-radius:4px;overflow:hidden;font-size:12px}
+.av{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#12b886}.tick{width:16px;height:16px;vertical-align:middle;margin-left:4px}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:0;font-size:16px}
+#gate{position:fixed;inset:0;background:#0d1b1e;display:flex;flex-direction:column;gap:18px;align-items:center;justify-content:center;z-index:5}[hidden]{display:none!important}
+#gate button{background:#fff;color:#222;display:flex;gap:10px;align-items:center;font-weight:700}#gate img{width:40px}
+#msg{position:fixed;top:60px;left:10px;right:10px;text-align:center;text-shadow:0 1px 4px #000;pointer-events:none;z-index:9}
+#gate{overflow:auto;padding:16px;justify-content:safe center;gap:10px}#gate input{max-width:320px;flex:none}#gate button{flex:none}
