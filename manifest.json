@@ -1,1 +1,1 @@
-{"name":"Vibzo","short_name":"Vibzo","start_url":"./","display":"standalone","background_color":"#0d1b1e","theme_color":"#0d1b1e","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name":"Vibzo","short_name":"Vibzo","start_url":"./","display":"fullscreen","background_color":"#0d1b1e","theme_color":"#0d1b1e","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
