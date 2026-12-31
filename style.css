@@ -58,3 +58,4 @@ nav{border-top:1px solid #ffffff1a;align-items:center}nav button{background:none
 .panel{position:absolute;left:0;right:0;bottom:74px;display:flex;gap:6px;overflow-x:auto;padding:0 8px}.vol{flex:1}.ebar{padding:10px;display:flex}.ebar button{flex:1;border-radius:30px;padding:14px}
 .sounds{flex:1;background:#fff;color:#111;border-radius:20px 20px 0 0;padding:8px;height:52vh;display:flex;flex-direction:column;gap:6px}.sounds button{background:none;color:#111}.sounds input{background:#eef1f1}.slist{flex:1;overflow:auto}
 .srow{display:flex}.sounds .pick{flex:1;text-align:left}.pick small{display:block;color:#777}
+section button.sname{position:absolute;bottom:2px;left:10px;font-size:12px;padding:3px 8px;z-index:2}section .cap{bottom:34px}.sounds .pick.wide{display:block;width:100%}
